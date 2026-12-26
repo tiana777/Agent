@@ -1,15 +1,7 @@
 .env
 logs/
-.venv/
-python/
-prerequis/
-ollama/
-node/
-__pycache__/
 .env.*
 !.env.example
-*.tmp
-*.zip
 memoire/
 tickets/
-moteur_tickets/php86/
+ollama/models/blobs/sha256-5ee4f07*
